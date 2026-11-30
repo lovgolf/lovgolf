@@ -1,10 +1,9 @@
 # lovgolf
 
-I work with satellite communication and navigation payloads, and I'm interested in Python and algorithmic trading research, mostly by testing ideas honestly and writing down what fails.
+I'm interested in Python and algorithmic trading research, mostly by testing ideas honestly and writing down what fails.
 
 ## What I'm interested in
 
-- 🛰️ Satellite communication
 - 🐍 Python
 - 📉 Algorithmic trading research, using paper trading (simulated money) and honest backtests
 
