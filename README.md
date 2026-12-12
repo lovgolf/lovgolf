@@ -1,28 +1,48 @@
 # lovgolf
 
-I'm interested in Python and algorithmic trading research, mostly by testing ideas honestly and writing down what fails.
+Open-source Solana safety and honest backtesting tools. Free, read-only or paper-only, and written to show what **doesn't** work as well as what does.
 
-## What I'm interested in
+None of these tools can trade real money, and none ask for keys or wallets.
 
-- 🐍 Python
-- 📉 Algorithmic trading research, using paper trading (simulated money) and honest backtests
+## Start here
 
-## Projects
+New to checking a Solana token? Begin with **[awesome-solana-token-safety](https://github.com/lovgolf/awesome-solana-token-safety)**: a 60-second checklist plus free tools for each check, and the limits of each. Then try [solana-token-safety-check](https://github.com/lovgolf/solana-token-safety-check) to run the main checks on any token mint.
 
-Small, original, open-source projects from my learning. All of them are read-only or paper-only: none can trade real money, and none handle keys or wallets.
+## Token safety
+
+| Project | What it does |
+|---|---|
+| [awesome-solana-token-safety](https://github.com/lovgolf/awesome-solana-token-safety) | A curated list of free checks to run before buying a Solana token, with what each shows and its limits |
+| [solana-token-safety-check](https://github.com/lovgolf/solana-token-safety-check) | Read-only check of mint and freeze authority, transfer fee, Token-2022 extensions, LP locked % and top holders |
+| [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) | Read-only tool that scores a token for common scam signs using public APIs |
+| [liquidity-volume-check](https://github.com/lovgolf/liquidity-volume-check) | Compares 24h volume with pool liquidity and warns about possible wash volume |
+| [trading-repo-safety-scanner](https://github.com/lovgolf/trading-repo-safety-scanner) | Scans a trading-bot repo for key-stealing and other risky code without running it |
+
+## Backtesting / research checks
+
+| Project | What it does |
+|---|---|
+| [honest-crypto-backtester](https://github.com/lovgolf/honest-crypto-backtester) | A backtester that charges fees and slippage on every fill, with a walk-forward example |
+| [backtest-fee-reality-check](https://github.com/lovgolf/backtest-fee-reality-check) | Shows how fees and slippage can turn a "winning" backtest into a loser |
+| [lookahead-bias-checker](https://github.com/lovgolf/lookahead-bias-checker) | Finds backtests that accidentally use future data |
+| [solana-copytrade-wallet-grader](https://github.com/lovgolf/solana-copytrade-wallet-grader) | Grades whether copying a Solana wallet would still have paid when you arrive late |
+
+## Paper trading
+
+| Project | What it does |
+|---|---|
+| [paper-trading-bot-template](https://github.com/lovgolf/paper-trading-bot-template) | A small paper-trading skeleton with a 1% risk manager and no live-trading code |
+
+## Notes
 
 | Project | What it is |
 |---|---|
-| [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) | Read-only Python tool that scores a Solana token for common scam signs using public APIs |
-| [honest-crypto-backtester](https://github.com/lovgolf/honest-crypto-backtester) | Backtester that charges fees and slippage and doesn't assume candle highs or lows are fills, with a walk-forward example |
-| [paper-trading-bot-template](https://github.com/lovgolf/paper-trading-bot-template) | Paper-trading skeleton with a 1% risk manager and no live-trading code |
-| [crypto-trading-research-notes](https://github.com/lovgolf/crypto-trading-research-notes) | Plain-language research notes, including what failed |
+| [crypto-trading-research-notes](https://github.com/lovgolf/crypto-trading-research-notes) | Plain-language research notes on costs, backtesting traps and scams, including what failed |
 
 ## A note on trading
 
-Most trading bots and most memecoin traders lose money, and my own tests mostly agree. I share this work to learn and to help
-others avoid common mistakes, not to promote anything. **Nothing here is financial advice.**
+Most trading bots and most memecoin traders lose money. I share this work to help others avoid common mistakes, not to promote anything. **Nothing here is financial advice, and no profit is promised.**
 
 ## Say hi
 
-Feedback, corrections and suggestions are welcome through issues on any of the repos above.
+Feedback, corrections and suggestions are welcome through issues on any of the repos above. More on X: [@0xhac](https://x.com/0xhac).
