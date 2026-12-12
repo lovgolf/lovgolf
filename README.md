@@ -25,6 +25,7 @@ New to checking a Solana token? Begin with **[awesome-solana-token-safety](https
 | [honest-crypto-backtester](https://github.com/lovgolf/honest-crypto-backtester) | A backtester that charges fees and slippage on every fill, with a walk-forward example |
 | [backtest-fee-reality-check](https://github.com/lovgolf/backtest-fee-reality-check) | Shows how fees and slippage can turn a "winning" backtest into a loser |
 | [lookahead-bias-checker](https://github.com/lovgolf/lookahead-bias-checker) | Finds backtests that accidentally use future data |
+| [build-your-own-honest-backtester](https://github.com/lovgolf/build-your-own-honest-backtester) | A step-by-step guide to building a small honest backtester in Python, with offline sample data and tests |
 | [solana-copytrade-wallet-grader](https://github.com/lovgolf/solana-copytrade-wallet-grader) | Grades whether copying a Solana wallet would still have paid when you arrive late |
 
 ## Paper trading
@@ -38,6 +39,7 @@ New to checking a Solana token? Begin with **[awesome-solana-token-safety](https
 | Project | What it is |
 |---|---|
 | [crypto-trading-research-notes](https://github.com/lovgolf/crypto-trading-research-notes) | Plain-language research notes on costs, backtesting traps and scams, including what failed |
+| [free-crypto-data-apis](https://github.com/lovgolf/free-crypto-data-apis) | A hand-checked list of free crypto and Solana data sources, with key needs and free-tier limits |
 
 ## A note on trading
 
