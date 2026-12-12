@@ -17,6 +17,7 @@ New to checking a Solana token? Begin with **[awesome-solana-token-safety](https
 | [solana-rugcheck-toolkit](https://github.com/lovgolf/solana-rugcheck-toolkit) | Read-only tool that scores a token for common scam signs using public APIs |
 | [liquidity-volume-check](https://github.com/lovgolf/liquidity-volume-check) | Compares 24h volume with pool liquidity and warns about possible wash volume |
 | [trading-repo-safety-scanner](https://github.com/lovgolf/trading-repo-safety-scanner) | Scans a trading-bot repo for key-stealing and other risky code without running it |
+| [rug-news-radar](https://github.com/lovgolf/rug-news-radar) | Reads public security and crypto news feeds and writes a daily digest of scam, exploit and rug headlines, with the source and time on every line |
 
 ## Backtesting / research checks
 
@@ -40,6 +41,13 @@ New to checking a Solana token? Begin with **[awesome-solana-token-safety](https
 |---|---|
 | [crypto-trading-research-notes](https://github.com/lovgolf/crypto-trading-research-notes) | Plain-language research notes on costs, backtesting traps and scams, including what failed |
 | [free-crypto-data-apis](https://github.com/lovgolf/free-crypto-data-apis) | A hand-checked list of free crypto and Solana data sources, with key needs and free-tier limits |
+
+## Creator tools
+
+| Project | What it does |
+|---|---|
+| [crypto-post-lint](https://github.com/lovgolf/crypto-post-lint) | Checks a crypto draft post before you publish it: length, AI-sounding words, hype and advice wording, hashtags and repeats. Scores 0 to 50, works offline |
+| [x-outlier-audit](https://github.com/lovgolf/x-outlier-audit) | Finds the posts that beat their author's usual numbers in a CSV or JSON file, with ratios and format tags. No API key |
 
 ## A note on trading
 
