@@ -49,6 +49,16 @@ New to checking a Solana token? Begin with **[awesome-solana-token-safety](https
 | [crypto-post-lint](https://github.com/lovgolf/crypto-post-lint) | Checks a crypto draft post before you publish it: length, AI-sounding words, hype and advice wording, hashtags and repeats. Scores 0 to 50, works offline |
 | [x-outlier-audit](https://github.com/lovgolf/x-outlier-audit) | Finds the posts that beat their author's usual numbers in a CSV or JSON file, with ratios and format tags. No API key |
 
+## Useful AI agent skills (forks)
+
+Forks of three open-source (MIT) agent skill repos that are useful for writing and research. Each one keeps its original licence and credits its author.
+
+| Fork | Original | What it does and how to use it |
+|---|---|---|
+| [humanizer](https://github.com/lovgolf/humanizer) | [blader/humanizer](https://github.com/blader/humanizer) | An agent skill that rewrites AI-sounding English so it reads naturally. Use it as a final polish pass on scripts, READMEs and posts, or open its `SKILL.md` and paste your draft under the prompt |
+| [last30days-skill](https://github.com/lovgolf/last30days-skill) | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | An agent skill that researches what people said about a topic in the last 30 days across Reddit, X, YouTube, Hacker News, Polymarket and more. Handy for finding timely topics; see its README for setup |
+| [marketingskills](https://github.com/lovgolf/marketingskills) | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | A collection of marketing skills for AI agents covering copywriting, SEO, conversion and growth. Useful as a reference for headlines, titles and copy |
+
 ## A note on trading
 
 Most trading bots and most memecoin traders lose money. I share this work to help others avoid common mistakes, not to promote anything. **Nothing here is financial advice, and no profit is promised.**
